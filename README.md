@@ -1,14 +1,19 @@
-# Jacksons Metalltechnik – Website
+# Jacksons – Ingenieurbüro für Metalltechnik · Website
 
-Statische Website (HTML/CSS/JS, kein Build-Schritt) für Jacksons Metalltechnik.
-Design: modern & schlicht, Farbwelt Schwarz / Weiß / Messing.
+Statische Website (HTML/CSS/JS, kein Build-Schritt) für Jacksons – Ingenieurbüro für Metalltechnik.
+Design: modern & schlicht, abgeleitet vom Logo – Anthrazit, Stahlgrau, Kupfer (`#aa5438`), Winkel-Motiv aus der Bildmarke.
+
+## Logo
+
+`assets/logo/` enthält Bildmarke und Schriftzug als Vektor (SVG), je in einer Version für helle (`-dark`) und dunkle Hintergründe (`-light`).
+Quelle: „Schriftzug und Logo – neu.pdf“, Variante JACKSONS in Kupfer.
 
 ## Seiten
 
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Home: Hero, Was wir tun, Leistungen, Ablauf, Zitat, Werkstoffe, CTA |
-| `leistungen.html` | 6 Leistungen im Detail mit Unternavigation + Oberflächen |
+| `leistungen.html` | 6 Leistungen im Detail mit Unternavigation + Ausführung |
 | `ueber-uns.html` | Geschichte, Kennzahlen, Werte, Inhaber |
 | `kontakt.html` | Kontaktdaten + Formular (Name, E-Mail, Telefon, Nachricht) |
 | `impressum.html`, `datenschutz.html` | Rechtstexte (Vorlagen) |
@@ -27,30 +32,25 @@ Design: modern & schlicht, Farbwelt Schwarz / Weiß / Messing.
 
 ## Schriften
 
-Die Schriften (Manrope, Cormorant Garamond – Open Font License) werden lokal aus `assets/fonts/` geladen
-(DSGVO-konform, keine Verbindung zu Google). Benötigt werden:
+Die Schrift (Manrope – Open Font License) wird lokal aus `assets/fonts/manrope-variable.woff2` geladen
+(DSGVO-konform, keine Verbindung zu Google).
 
-- `assets/fonts/manrope-variable.woff2`
-- `assets/fonts/cormorant-garamond-500.woff2`
-- `assets/fonts/cormorant-garamond-500-italic.woff2`
-
-Hochladen auf GitHub: Repo → *Add file → Upload files* → Dateien in den Ordner `assets/fonts/` ziehen
+Hochladen auf GitHub: Repo → *Add file → Upload files* → Datei in den Ordner `assets/fonts/` ziehen
 (Pfad oben im Upload-Dialog eintippen). Fehlen die Dateien, greift automatisch eine Systemschrift.
 
 ## Vor dem Livegang ersetzen (Checkliste)
 
-Alle Platzhalter sind im Code mit `class="ph"` markiert (leicht messingfarben hinterlegt).
+Alle Platzhalter sind im Code mit `class="ph"` markiert (leicht kupferfarben hinterlegt).
 Suche nach `class="ph"` findet alle Stellen.
 
 - [ ] Adresse, Telefon, E-Mail (in jeder Seite im Footer + Kontakt)
-- [ ] Inhabername, Meistertitel, Werdegang (`ueber-uns.html`)
+- [ ] Inhabername, Berufsbezeichnung, Werdegang (`ueber-uns.html`)
 - [ ] Kennzahlen: Jahre Erfahrung, Projekte, Mitarbeiter (`ueber-uns.html`)
 - [ ] Einzugsgebiet „Musterstadt und Umgebung“ (`ueber-uns.html`)
 - [ ] Erreichbarkeit / Öffnungszeiten (`kontakt.html`)
-- [ ] Impressum: USt-ID, Handwerkskammer, Betriebsnummer
+- [ ] Impressum: USt-ID, Berufsbezeichnung, ggf. Ingenieurkammer
 - [ ] Datenschutz: Stand-Datum, Web3Forms-Anbieterangaben – rechtlich prüfen lassen
 - [ ] Web3Forms Access Key
-- [ ] Logo (aktuell Wortmarke „J“ im Messing-Rahmen + Schriftzug)
 - [ ] Wenn alles ersetzt ist: CSS-Regel `.ph { … }` in `assets/css/style.css` löschen
 
 ## Bilder tauschen
@@ -62,7 +62,7 @@ in `assets/img/` legen und im HTML die Endung anpassen, z. B. `hero.svg` → `he
 |---|---|
 | `hero.svg` | Startseite, großes Hintergrundbild (Werkstatt/Schweißen) |
 | `intro.svg` | Startseite „Was wir tun“ (Hochformat 4:5) |
-| `gelaender`, `treppen`, `tore`, `balkone`, `stahlbau`, `reparatur` | Leistungsseite (16:10) |
+| `konstruktion`, `statik`, `gelaender`, `tore`, `balkone`, `stahlbau` | Leistungsseite (16:10) |
 | `werkstatt.svg` | Zitat-Band + Kopfbild Leistungen |
 | `team.svg` | Kopfbild Über uns |
 | `inhaber.svg` | Portrait Inhaber (Hochformat 4:5) |
