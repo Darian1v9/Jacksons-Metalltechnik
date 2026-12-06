@@ -6,7 +6,5 @@
 </defs>
 <rect width="1600" height="1000" fill="url(#g)"/><rect width="1600" height="1000" fill="url(#p)"/>
 <rect x="-320" y="0" width="1120" height="1000" fill="url(#s)" transform="skewX(-20)"/>
-<g fill="none" stroke="#b0915a" stroke-opacity=".55" stroke-width="2">
-<path d="M64 100 V40 H124"/><path d="M1476 960 H1536 V900"/></g>
-<text x="68" y="954" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#cdb183" fill-opacity=".75">BILDPLATZHALTER · STAHLBAU</text>
+<text x="68" y="954" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#cd7a5c" fill-opacity=".75">BILDPLATZHALTER · STAHLBAU</text>
 </svg>

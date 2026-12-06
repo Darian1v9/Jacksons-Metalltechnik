@@ -6,7 +6,5 @@
 </defs>
 <rect width="1200" height="1500" fill="url(#g)"/><rect width="1200" height="1500" fill="url(#p)"/>
 <rect x="-240" y="0" width="840" height="1500" fill="url(#s)" transform="skewX(-20)"/>
-<g fill="none" stroke="#b0915a" stroke-opacity=".55" stroke-width="2">
-<path d="M48 120 V60 H108"/><path d="M1092 1440 H1152 V1380"/></g>
-<text x="52" y="1434" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="4" fill="#cdb183" fill-opacity=".75">BILDPLATZHALTER · PROJEKT – TREPPE</text>
+<text x="1110" y="90" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#cd7a5c" fill-opacity=".55">BILDPLATZHALTER · PROJEKT</text>
 </svg>
